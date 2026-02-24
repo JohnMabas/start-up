@@ -1,0 +1,397 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    background: rgb(63, 219, 180);
+
+
+}
+
+.nav-bar {
+    background: rgb(63, 219, 180);
+    display: flex;
+    justify-content: space-around;
+    height: 70%;
+    padding: 30px;
+
+}
+
+.nav-bar ul {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.nav-bar a {
+    text-decoration: none;
+}
+
+.nav-bar a:hover {
+    /* background: black; */
+    text-decoration: underline;
+    color: black;
+    cursor: pointer;
+}
+
+.nav-bar li {
+    list-style-type: none;
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.logo {
+    margin-right: 30%;
+}
+
+.welcome {
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+    /* margin: 50px; */
+
+}
+
+.welcome-text1 {
+    color: white;
+    padding: 30px;
+
+}
+
+.welcome-text1 h5,
+h2,
+p {
+    padding-bottom: 20px;
+
+}
+
+.welcome-text1 h5 {
+    font-size: 17px;
+
+}
+
+.welcome-text1 h2 {
+    font-size: 50px;
+
+
+
+}
+
+.welcome-text1 .welcome-btn {
+    width: 120px;
+    height: 43px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+.partnerd {
+    text-align: center;
+    padding: 4%;
+}
+
+.partnerd h5 {
+    color: rgb(63, 219, 180);
+    font-size: 15px;
+    padding-bottom: 10px;
+    letter-spacing: 5px;
+}
+
+.partnerd h4 {
+    font-size: 25px;
+    padding-bottom: 20px;
+}
+
+.partnerd p {
+    line-height: 30px;
+
+}
+
+.partnerd .partnerd-img {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    padding-bottom: 50px;
+}
+
+.partnerd .partnerd-btn {
+    width: 150px;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background: black;
+    color: white;
+
+}
+
+.lorem {
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    padding: 20px;
+    margin: 55px;
+}
+
+.lorem .lorem-text {
+    margin-top: 10%;
+}
+
+.lorem .lorem-text h3 {
+    padding-bottom: 20px;
+    font-size: 35px;
+}
+
+.lorem .lorem-text .lorem-btn {
+    width: 150px;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background: black;
+    color: white;
+
+}
+
+.team {
+    text-align: center;
+    padding-top: 30px;
+
+
+}
+
+
+.team h5 {
+    padding-bottom: 10px;
+    font-size: 16px;
+    color: rgb(63, 219, 180);
+
+}
+
+.team h2 {
+    font-size: 40px;
+    letter-spacing: 5px;
+
+}
+
+.team p {
+    line-height: 30px;
+}
+
+.team-img {
+    padding-bottom: 20px;
+
+}
+
+.team .team-btn {
+    width: 150px;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background: black;
+    color: white;
+
+
+}
+
+footer {
+    background: rgb(63, 219, 180);
+    height: 120px;
+    /* padding: 30px; */
+    padding-top: 50px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+footer p {
+    color: white;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-left: 30%;
+
+}
+
+footer .footer-img {
+    display: flex;
+    gap: 25px;
+
+}
+
+
+/*........... portfolio............ */
+
+.portfolio {
+    text-align: center;
+    margin-top: 35px;
+    padding-bottom: 20px;
+}
+
+.portfolio h5 {
+    color: rgb(63, 219, 180);
+
+    font-size: 16px;
+    letter-spacing: 3px;
+    padding-bottom: 20px;
+}
+
+.portfolio h3 {
+    font-size: 40px;
+    padding-bottom: 20px;
+
+}
+
+.portfolio p {
+    line-height: 30px;
+    font-size: 20px;
+    letter-spacing: 2px;
+
+
+
+}
+
+.portfolio-img {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2em;
+
+}
+
+.portfolio-btn {
+    width: 150px;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background: black;
+    color: white;
+    margin-top: 20px;
+
+}
+
+
+
+/* .......Our Services..............*/
+
+
+.services {
+    text-align: center;
+}
+
+.services h5 {
+    color: rgb(63, 219, 180);
+    font-size: 16px;
+    letter-spacing: 3px;
+    padding-top: 20px;
+}
+
+.services h3 {
+    font-size: 40px;
+    padding-bottom: 20px;
+
+}
+
+.services p {
+    line-height: 30px;
+    font-size: 20px;
+    letter-spacing: 2px;
+
+
+
+}
+
+
+.services-box {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    text-align: center;
+    margin: 30px;
+
+}
+
+.services-box .box-text {
+    width: 30%;
+    height: 500px;
+    border: 1px solid white;
+    box-shadow: 0 0px 8px rgba(0, 0, 0, 0.2);
+    padding-top: 50px;
+}
+
+.services-box .box-text h6 {
+    font-size: 15px;
+    padding-top: 3px;
+
+}
+
+.services-box .box-text p {
+    /* padding-top: 10px; */
+
+}
+
+.services-box .box-text button {
+    width: 150px;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background: black;
+    color: white;
+    margin-top: 20px;
+
+}
+
+/* .services-box .box-text .box-pL{
+    padding-bottom: 30px;
+
+  
+} */
+
+
+
+/*........... contact......... */
+
+
+.contact {
+    text-align: center;
+    padding-top: 30px;
+}
+
+.contact p {
+    padding-top: 10px;
+    line-height: 30px;
+    letter-spacing: 2px;
+
+}
+
+.contact-form {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    padding-bottom: 50px;
+}
+
+.contact-form input {
+    width: 500px;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.contact-form label {
+    font-size: 20px;
+  
+}
+
+.contact-form button {
+    width: 500px;
+    height: 40px;
+    background: black;
+    color: white;
+    border: 1px solid black;
+    border-radius: 4px;
+}
